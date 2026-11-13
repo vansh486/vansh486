@@ -154,7 +154,7 @@ I'm interested in connecting with developers, learning from the community, and c
 - **LinkedIn:** [linkedin.com/in/vanshraj-singh-tomar](https://linkedin.com/in/vanshraj-singh-tomar)
 - **GitHub:** [github.com/vansh486](https://github.com/vansh486)
 - **Portfolio:** [vrstportfolio.netlify.app](https://vrstportfolio.netlify.app/)
-- **Email:** [vanshraj.singh@iilm.edu](mailto:vanshraj.singh@iilm.edu)
+- **Email:** [vanshtom554@gmail.com](mailto:vanshtom554@gmail.com)
 
 ---
 
