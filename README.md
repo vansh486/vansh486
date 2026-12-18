@@ -1,165 +1,84 @@
 <div align="center">
 
-# Hi, I'm Vansh Raj Singh Tomar 👋
+# Vansh Raj Singh Tomar
 
-### B.Tech CSE Student · Full-Stack Development · Applied Machine Learning
+**B.Tech CSE @ IILM University · Software Engineering · Applied Machine Learning**
 
-I build practical software projects, explore machine learning, and enjoy turning ideas into working prototypes.
+I turn practical ideas into working prototypes across full-stack systems, mobile apps, and computer vision.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vanshraj-singh-tomar)
-[![GitHub](https://img.shields.io/badge/GitHub-vansh486-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vansh486)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vrstportfolio.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanshraj.singh@iilm.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vanshraj-singh-tomar)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2E8B57?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vrstportfolio.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanshtom554@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I'm a **Computer Science and Engineering student at IILM University**, pursuing a B.Tech degree (2024–2028). I'm interested in software development and applied machine learning, particularly projects that solve practical problems.
+Final-track **B.Tech Computer Science & Engineering** student at **IILM University, Greater Noida** (2024–2028) and former **Software Development Engineer Intern at Bluestock**. I work with a prototype-first mindset—scoping a problem, shipping a working baseline end-to-end, and iterating through testing and real benchmarks.
 
-I enjoy working across the development process—from understanding a problem and designing a solution to building features, working with data, and improving a prototype through testing.
+- **Focus:** Full-stack engineering, REST APIs, Data Structures & Algorithms, and applied computer vision
+- **Open to:** Software Engineering & ML internships, technical collaborations, and open-source work
 
-- 🎓 **Education:** B.Tech in Computer Science and Engineering, IILM University
-- 📍 **Location:** Greater Noida, India
-- 💡 **Interests:** Full-stack development, machine learning, computer vision, and software engineering
-- 🎯 **Currently focused on:** Building practical projects and strengthening my development fundamentals
-- 🤝 **Open to:** Internship opportunities, project collaboration, and learning from other developers
+---
 
-## Technical Skills
+## Experience & Leadership
 
-### Programming Languages
+| Role | Organization | Highlights |
+| :--- | :--- | :--- |
+| **Software Development Engineer Intern** | **Bluestock** | Contributed to the development and optimization of core web and backend systems. |
+| **Joint Secretary** | **Core Programming Club (CPC), IILM University** | Coordinate student-club operations, recruitment, communication, and programming events. |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-
-### Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-
-### Data Science & Machine Learning
-
-![Python](https://img.shields.io/badge/Python-Data%20Work-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square)
-
-### Databases, Tools & Platforms
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+---
 
 ## Featured Projects
 
-### 1. AI-Based Sign Language Converter
+| Project | Highlights | Tech Stack |
+| :--- | :--- | :--- |
+| **AI-Based Sign Language Translator** | Real-time isolated Indian Sign Language (ISL) web prototype converting gestures to English text and speech. Extracted 258 landmarks across 75 pose/hand nodes with MediaPipe Holistic and trained a hybrid ST-GCN + Transformer model. Achieved **80.00% test accuracy (79.81% macro-F1)** on a custom 5-class ISL dataset and **89.53% (85.75% macro-F1)** on INCLUDE-50. Exploring continuous signing (CTC) and bidirectional speech-to-sign avatars next. | `Python` `PyTorch` `OpenCV` `MediaPipe` `FastAPI` `React` |
+| **Stock Price Prediction** | End-to-end LSTM time-series prediction prototype pulling historical data via `yfinance`, engineering indicators (RSI, MACD, Bollinger Bands, EMA), and evaluating forecasts with back-testing metrics alongside RMSE, MAE, and MAPE. | `Python` `TensorFlow` `Keras` `FastAPI` `Pandas` `Scikit-learn` |
+| **FixiConnect** | Crowdsourced civic issue reporting platform with a mobile client for photo/location reporting and an admin analytics dashboard with Leaflet heatmaps and Chart.js summaries. Advanced with **Team Synapses** from the internal hackathon to register on the **Smart India Hackathon (SIH) 2025** portal. | `Flutter` `Firebase` `JavaScript` `Leaflet` `Chart.js` |
+| **Solar Energy Optimizer** | Software prototype focused on improving solar-energy utilization, built and presented at **Sustain-A-Thon 2025** (Sharda University). | `React` `TypeScript` `Vite` `Tailwind CSS` `Supabase` |
 
-**Major project · In progress**
-
-An ongoing project exploring how computer vision and machine learning can help convert sign-language gestures into text and speech, with a complementary speech-to-sign experience using an animated avatar.
-
-**Work completed / in progress:**
-- Prepared a custom Indian Sign Language dataset; data collection and refinement are ongoing.
-- Implemented video processing and landmark extraction using MediaPipe.
-- Developed an initial sign-recognition model based on Spatial-Temporal Graph Convolutional Networks (ST-GCN).
-- Working on backend integration and the 3D avatar component; frontend integration remains part of the project work.
-
-**Technologies:** Python, MediaPipe, ST-GCN, computer vision, machine learning
-
-### 2. Stock Price Prediction Using Machine Learning
-
-**Machine learning project**
-
-A project focused on analysing historical stock-market data and experimenting with time-series prediction using an LSTM-based model.
-
-**Key components:**
-- Historical market-data collection using `yfinance`.
-- Feature engineering using technical indicators such as RSI, MACD, Bollinger Bands, moving averages, and EMA.
-- Preparation of sequential data for LSTM modelling.
-- Evaluation planning using prediction metrics such as RMSE, MAE, and MAPE, alongside financial measures such as returns and maximum drawdown.
-
-**Technologies:** Python, TensorFlow/Keras, Pandas, NumPy, Scikit-learn, Matplotlib, `yfinance`
-
-### 3. Fixiconnect — Civic Issue Reporting Platform
-
-**Civic technology project · Prototype**
-
-A platform concept designed to help citizens report local civic issues—such as potholes and damaged streetlights—and make their status more transparent to the community and municipal teams.
-
-**Prototype features:**
-- Issue-reporting workflow with descriptions, photographs, and location context.
-- Admin dashboard concept for viewing and managing reported issues.
-- Map-based issue visualisation using Leaflet.
-- Dashboard charts and summaries using Chart.js.
-
-**Technologies used in the prototype:** HTML, CSS, JavaScript, Leaflet, Chart.js
-
-### 4. Additional Projects
-
-- **IRCTC Website:** A Java-based academic project built with Gradle and a local database.
-- **Solar Optimizer:** A project exploring ways to improve solar-energy utilisation.
-- **Mini Games:** Small programming projects created to practise development fundamentals and problem-solving.
-
-> Project descriptions reflect the current scope and development stage. Add repository and demo links to each project once the corresponding repositories are public and ready to review.
-
-## Leadership & Activities
-
-**Joint Secretary — Core Programming Club (CPC), IILM University**
-
-Contribute to student-club activities, recruitment coordination, communication, and planning for programming-focused events and initiatives.
-
-## Achievements & Certifications
-
-- 🥈 **Ideathon Runner-Up** — IILM University.
-- **Google Data Analytics Professional Certificate** — completed.
-- **Applied Data Science with Python** — Coursera specialization.
-
-## Currently Learning
-
-- Data Structures and Algorithms, with a focus on problem-solving.
-- Building and integrating REST APIs and backend services.
-- Developing reliable full-stack applications.
-- Applied machine learning and computer-vision workflows.
-- Cloud and deployment fundamentals.
-
-## GitHub Statistics
-
-<div align="center">
-
-[![Vansh's GitHub stats](https://github-readme-stats.vercel.app/api?username=vansh486&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/vansh486)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vansh486&layout=compact&theme=github_dark&hide_border=true)](https://github.com/vansh486)
-
-[![Vansh's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=vansh486&theme=github-compact&hide_border=true)](https://github.com/vansh486)
-
-</div>
-
-## Let's Connect
-
-I'm interested in connecting with developers, learning from the community, and collaborating on meaningful projects.
-
-- **LinkedIn:** [linkedin.com/in/vanshraj-singh-tomar](https://linkedin.com/in/vanshraj-singh-tomar)
-- **GitHub:** [github.com/vansh486](https://github.com/vansh486)
-- **Portfolio:** [vrstportfolio.netlify.app](https://vrstportfolio.netlify.app/)
-- **Email:** [vanshtom554@gmail.com](mailto:vanshtom554@gmail.com)
+**Other Projects:** IRCTC Website (Java, Gradle, local database) · Airline Ticket Booking Database (ER modeling & SQL) · Programming Mini Games
 
 ---
 
-<div align="center">
+## Tech Stack
 
-*Learning by building. Improving with every project.*
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
+| **Web & Mobile** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **ML & Vision** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square) |
+| **Data & Tools** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
-</div>
+---
+
+## Achievements & Certifications
+
+- **Ideathon Runner-Up** — IILM University
+- **Smart India Hackathon (SIH) 2025** — Advanced from internal hackathon with Team Synapses
+- **Google Data Analytics Professional Certificate** — Google
+- **Applied Data Science with Python** — Coursera Specialization
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/vansh486">
+    <img height="155" src="https://github-readme-stats.vercel.app/api?username=vansh486&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/vansh486">
+    <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vansh486&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <sub>Learning by building. Improving with every project.</sub><br/>
+  <sub><a href="https://linkedin.com/in/vanshraj-singh-tomar">LinkedIn</a> · <a href="https://vrstportfolio.netlify.app/">Portfolio</a> · <a href="mailto:vanshtom554@gmail.com">vanshtom554@gmail.com</a></sub>
+</p>
